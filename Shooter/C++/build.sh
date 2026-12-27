@@ -1,0 +1,1 @@
+g++ shooter.cpp -o build -g -Wall -std=c++17 -lraylib -lGL -lm -lpthread -ldl -lrt -lX11

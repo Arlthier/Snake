@@ -1,0 +1,1 @@
+gcc 3d.c -o shooter -g -Wall -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
