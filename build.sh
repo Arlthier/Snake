@@ -1,0 +1,1 @@
+g++ -std=c++17 -g anotsnak.cpp -o snake -lsfml-graphics -lsfml-window -lsfml-system
